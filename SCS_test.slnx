@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="SCS_test/SCS_test.vcxproj" Id="9f20f297-4950-484a-abd1-505132da088f" />
+</Solution>
